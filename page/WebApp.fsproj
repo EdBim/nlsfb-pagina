@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>false</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Feliz.ViewEngine" Version="1.0.3" />
+    <PackageReference Include="Giraffe" Version="8.2.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
+  </ItemGroup>
+
+<ItemGroup>
+  
+  <Compile Include="Database.fs" />
+  <Compile Include="RootTable.fs" />
+  <Compile Include="ChildTable.fs" />
+  <Compile Include="DetailPage.fs" />
+  <Compile Include="Program.fs" />
+</ItemGroup></Project>
